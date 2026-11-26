@@ -18,7 +18,7 @@ public class DriverFactory {
 
     public static void initializeDriver() {
 
-        String browser = "edge";   // Change this to edge or firefox
+        String browser = System.getProperty("browser", "chrome");   // Change this to edge or firefox
 
         switch (browser.toLowerCase()) {
 
